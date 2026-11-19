@@ -177,7 +177,7 @@ export default function ContactPage() {
                     <p className="text-zinc-300">
                         <span className="text-zinc-400">Email:</span>{" "}
                         <a
-                            href="mailto:manangandhi1810@gmail.com"
+                            href="mailto:hello@manan.cloud"
                             className="text-blue-400 hover:text-blue-300 underline underline-offset-2"
                         >
                             hello@manan.cloud

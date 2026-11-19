@@ -18,7 +18,7 @@ export default function ExperiencePage() {
                             Mid Frequency Trading Intern
                         </h2>
                         <h3 className="text-lg text-zinc-400 mt-1">
-                            Ikiquant Technologies
+                            IkiQuant Technologies
                         </h3>
                         <p className="mt-2 text-sm text-zinc-500 font-mono">
                             March 2026 — Present
