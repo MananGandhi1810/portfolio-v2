@@ -1,5 +1,6 @@
 export const projects = [
     {
+        id: "intelliannounce",
         title: "IntelliAnnounce",
         description:
             "IntelliAnnounce filters important Indian market announcements and delivers concise AI-generated summaries as speech, so traders can stay focused on executing the trade instead of monitoring the screen.",
@@ -15,6 +16,7 @@ export const projects = [
         live: "https://intelliannounce.manan.cloud",
     },
     {
+        id: "leetcode-clone",
         title: "LeetCode Clone",
         description:
             "A platform to practice logic-based programming questions. Supports multiple languages (Python, Java, C, C++).",
@@ -32,6 +34,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/online-ide",
     },
     {
+        id: "mpstme-ontrack",
         title: "MPSTME OnTrack",
         description:
             "MPSTME OnTrack helps students store their schedule and class details. Currently has 1500+ downloads on Play Store and App Store combined.",
@@ -39,6 +42,7 @@ export const projects = [
         live: "https://ontrack.mpstme.dev/",
     },
     {
+        id: "save-birds-admin-dashboard",
         title: "Save Birds Admin Dashboard",
         description:
             "Admin dashboard for the Save Birds NGO, allowing for easy management and monitoring of bird rescue and rehabilitation efforts. Developed the app, website and backend, which supports 30+ bird cases per day in Kandivali, Mumbai.",
@@ -55,6 +59,7 @@ export const projects = [
         ],
     },
     {
+        id: "chess",
         title: "Chess",
         description:
             "A scalable chess game playable by multiple users at the same time.",
@@ -71,6 +76,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/online-chess",
     },
     {
+        id: "fluxgate",
         title: "FluxGate",
         description:
             "Self-hostable deployment platform to deploy GitHub repos to self-hosted servers; includes natural-language deploy option. Winner — Best use of Gemini API at HackThisFall Virtual 2024.",
@@ -87,6 +93,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/FluxGate",
     },
     {
+        id: "adeon",
         title: "Adeon",
         description:
             "An open source developer microtools platform designed to streamline and enhance the software development lifecycle using AI. Features include AI-powered Code Documentation Generation, Pull Request Analysis, Vulnerability Scanning, Development Environment Provisioning and CI/CD triggered Deployments.",
@@ -104,6 +111,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/Adeon",
     },
     {
+        id: "mpstme-pics",
         title: "MPSTME.pics",
         description:
             "A platform for MPSTME students to share and explore event photos.",
@@ -119,6 +127,7 @@ export const projects = [
         repo: "https://github.com/KartikJain14/mpstme.pics",
     },
     {
+        id: "automated-interview-platform",
         title: "Automated Interview Platform",
         description:
             "Interview simulation platform that provides feedback and scoring to help users improve. Built for Smart India Hackathon 2024.",
@@ -135,6 +144,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/Vichaar-Manthan-SIH-2024",
     },
     {
+        id: "skvjum-a-community-app",
         title: "SKVJUM: A Community App",
         description:
             "A community app for the members of Shree Khambhat Vishashrimali Jain Upnagar Mandal.",
@@ -142,6 +152,7 @@ export const projects = [
         live: "https://play.google.com/store/apps/details?id=com.skvjum.skvjum_app",
     },
     {
+        id: "openquant",
         title: "OpenQuant",
         description:
             "An open source data dashboard with AI-powered insights, visualizations, strategy backtesting and more for the stock market. Winner of FOSS Club MPSTME CodeForge 2026 Hackathon.",
@@ -149,6 +160,7 @@ export const projects = [
         repo: "https://github.com/Neurotechh/CodeForge",
     },
     {
+        id: "formbar",
         title: "FormBar",
         description:
             "An open source Google Forms/Tally.so alternative with AI-powered form generation, realtime collaboration and WhatsApp-based form filling options. Runner up at ACM MPSTME ReCode 2026 Hackathon.",
@@ -164,6 +176,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/FormBar",
     },
     {
+        id: "brainybox",
         title: "BrainyBox",
         description:
             "An edutainment platform that helps students learn concepts in an interactive way. 1st runner up at IET Hack n Code, MPSTME.",
@@ -177,6 +190,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/BinaryBandits-HnC-2024",
     },
     {
+        id: "dreamscale",
         title: "DreamScale",
         description:
             "AI-powered personal startup advisor guiding solo founders through each stage of their journey. Developed at Cyber Cypher 4.0 Round 1.",
@@ -193,6 +207,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/DreamScale",
     },
     {
+        id: "homeconnect",
         title: "HomeConnect",
         description:
             "HomeConnect — a project built to demo full-stack features and collaboration (details in linked repo).",
@@ -209,6 +224,7 @@ export const projects = [
         repo: "https://github.com/ItsSpirax/Cyber-Cypher-4.0-Finals",
     },
     {
+        id: "yeticode",
         title: "YetiCode",
         description:
             "Web application to reduce development time and bugs. Winner at Datathon 3.0 by Analytika MPSTME.",
@@ -227,6 +243,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/YetiCode",
     },
     {
+        id: "dockersensei",
         title: "DockerSensei",
         description:
             "Docker container management system for managing and monitoring containers across servers.",
@@ -234,6 +251,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/dockersensei",
     },
     {
+        id: "llm-breakout",
         title: "LLM Breakout",
         description:
             "The classic Breakout game with a twist of Generative AI. Runner up for Most Fun Project in Supabase Launch Week 15 Hackathon.",
@@ -242,6 +260,7 @@ export const projects = [
         live: "https://lw15.akshaykripalani.tech/",
     },
     {
+        id: "adgen",
         title: "AdGen",
         description:
             "Platform for competitive intelligence, market analysis and social sentiment tracking across channels. Built at Level Supermind Hackathon.",
@@ -262,6 +281,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/level-supermind-hackathon-2025",
     },
     {
+        id: "cloudflare-ai-dart",
         title: "cloudflare_ai (Dart)",
         description:
             "A Dart library for using Cloudflare Workers AI to perform various AI-based operations.",
@@ -270,6 +290,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/cloudflare-ai-dart",
     },
     {
+        id: "conversify",
         title: "Conversify",
         description:
             "An app to help people discover others across domains to build projects together. Built during a 24-hour hackathon.",
@@ -277,6 +298,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/Verbal-Virtuosos-Debate-a-thon",
     },
     {
+        id: "stock-market-game",
         title: "Stock Market Game",
         description:
             "A realtime online multiplayer game simulating a stock market.",
@@ -284,6 +306,7 @@ export const projects = [
         repo: "https://github.com/MananGandhi1810/StockMarketGame",
     },
     {
+        id: "electricvehicles-website",
         title: "ElectricVehicles Website",
         description:
             "A website to help people make informed decisions when buying electric vehicles.",

@@ -2,6 +2,7 @@ export const blogs = [
     {
         slug: "portfolio-over-terminal",
         title: "How I Serve My Portfolio Over The Terminal",
+        description: "How I used Python and raw TCP sockets to make my portfolio available from the terminal.",
         date: "2026-01-30",
         author: "Manan Gandhi",
         content: `

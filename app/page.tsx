@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { homeProfile } from "@/data/profile";
 import GitHubContrib from "../components/GitHubContrib";
 import ProjectCard from "../components/ProjectCard";
 import Button from "../components/ui/Button";
@@ -38,26 +39,13 @@ export default function Home() {
                                     Hi, I&apos;m Manan Gandhi
                                 </h1>
                                 <p className="text-xs sm:text-sm text-zinc-400 mt-2">
-                                    20 · Mid Frequency Trading Intern @ IkiQuant
-                                    Technologies · 8x Hackathon Winner · ICPC Regionalist · FOSS Enthusiast
+                                    {homeProfile.summary}
                                 </p>
                             </div>
                         </div>
 
                         <p className="mt-6 text-sm sm:text-base text-zinc-300 leading-relaxed">
-                            I'm a 20-year-old computer engineering student at
-                            NMIMS MPSTME. I like to code and build projects. I'm
-                            experienced in App Development, Backend Development,
-                            Cybersecurity, and AI/ML. I am currently working as
-                            a Mid Frequency Trading Intern at IkiQuant
-                            Technologies. I love participating in hackathons,
-                            and have won 8 hackathons (yet). I occasionally indulge
-                            in competitive programming and am an ICPC
-                            regionalist. I'm a FOSS
-                            enthusiast, and I love building and contributing to
-                            open-source projects. I also enjoy finding bugs and
-                            security vulnerabilities in applications and
-                            websites.
+                            {homeProfile.bio}
                         </p>
 
                         <div className="mt-8 flex gap-2 flex-col sm:flex-row justify-center">

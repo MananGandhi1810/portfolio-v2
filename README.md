@@ -59,3 +59,27 @@ A modern, responsive personal portfolio website built with Next.js, showcasing p
 4. **Open your browser**
 
     Navigate to [http://localhost:3000](http://localhost:3000) to view the website.
+
+### Company hiring pages
+
+Visit `/hire/<company>` or `/hire/<company-domain>`. The company name and
+its official domain share one pitch after the employer is resolved. Different
+registered domains stay separate unless research identifies the same employer.
+Add `?role=systems%20engineer` to tailor the pitch to a role. Role-specific pitches
+are cached separately from the general company pitch. The same pitch is available
+as JSON at `/api/hire/<company>?role=systems%20engineer`.
+The first request researches
+the company with Gemini 2.5 Flash-Lite and Google Search grounding, writes the
+pitch with Gemini, and saves it in Upstash. Successful pitches
+have no TTL. Resolved product and alternate names are stored as Redis aliases
+for the employer and reuse the same pitch across visits. Unresolved names are cached
+for 15 minutes.
+
+Set `GEMINI_API_KEY`, `UPSTASH_REDIS_REST_URL`, and
+`UPSTASH_REDIS_REST_TOKEN` in `.env.local` and in the Vercel project environment.
+`GEMINI_MODEL` is optional. `HIRE_DAILY_LIMIT` defaults to 30 generation attempts
+per UTC day. To regenerate a specific pitch, delete its
+`hire:v1:pitch:domain:<official-domain>:<resume-version>` Redis key. Role-specific
+keys add a `:role:<role-version>` suffix. Replacing
+`public/Manan_Gandhi_Resume.pdf` changes the cache key automatically. Gemini reads
+the public PDF directly when writing a pitch.

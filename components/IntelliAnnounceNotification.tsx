@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 export default function IntelliAnnounceNotification() {
+    const pathname = usePathname();
     const [isVisible, setIsVisible] = useState(false);
     const [isLeaving, setIsLeaving] = useState(false);
 
@@ -25,7 +27,7 @@ export default function IntelliAnnounceNotification() {
         return () => window.clearTimeout(timeout);
     }, [isLeaving]);
 
-    if (!isVisible) return null;
+    if (!isVisible || pathname === "/hire" || pathname.startsWith("/hire/")) return null;
 
     return (
         <aside
