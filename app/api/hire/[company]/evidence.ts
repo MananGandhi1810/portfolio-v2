@@ -40,7 +40,7 @@ export const evidenceLinks = [
         id: "openalgo",
         title: "OpenAlgo contribution",
         href: "/experience",
-        excerpt: "During his internship at Sykes & Rays Equities, Manan fixed a critical issue in OpenAlgo’s Zerodha connector. The OpenAlgo maintainer publicly recognized the contribution.",
+        excerpt: "During his internship at Sykes and Ray Equities, Manan fixed a critical issue in OpenAlgo’s Zerodha connector. The OpenAlgo maintainer publicly recognized the contribution.",
     },
     { id: "resume", title: "Résumé", href: "/resume", excerpt: "" },
 ];
