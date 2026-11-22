@@ -4,7 +4,7 @@ export const homeProfile = {
 };
 
 export const aboutProfile = {
-    intro: "I'm Manan Gandhi, a computer engineering student at NMIMS MPSTME and a mid-frequency trading intern at IkiQuant Technologies. I research trading strategies for alpha and build systems for live execution, risk management, and market data. I'm certified in equity derivatives through NISM Series VIII. Outside trading, I build backend systems, data pipelines, and developer tools, contribute to open source, and report security vulnerabilities. I've won eight hackathons, qualified for the ICPC Amritapuri Regional Contest, and represented NMIMS MPSTME at DD Robocon in Delhi three years in a row. I also like tinkering with hardware and playing chess.",
+    intro: "I'm Manan Gandhi, a computer engineering student at NMIMS MPSTME. I build backend systems, data pipelines, and developer tools, contribute to open source, and report security vulnerabilities. I intern at IkiQuant Technologies and hold the NISM Series VIII equity derivatives certification. I've won eight hackathons, qualified for the ICPC Amritapuri Regional Contest, and represented NMIMS MPSTME at DD Robocon in Delhi three years in a row. Outside of work, I like tinkering with hardware and playing chess.",
     sections: [
         {
             title: "Trading systems",
