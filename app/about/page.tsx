@@ -49,6 +49,7 @@ const highlightedPhrases = [
     "contributed a fix",
     "Unstop",
     "Matiks",
+    "Chess.com",
     "IICPC",
     "DD Robocon",
     "won eight hackathons",
