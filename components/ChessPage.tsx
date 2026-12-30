@@ -10,7 +10,7 @@ export default function ChessPage({ puzzle = false }: { puzzle?: boolean }) {
                     {puzzle ? "404 / PAGE NOT FOUND" : "CHESS"}
                 </p>
                 <h1 className="text-5xl font-bold leading-tight tracking-tight chess-compact:col-span-full chess-compact:text-[clamp(18px,6vw,28px)] chess-compact:leading-[1.2]">
-                    {puzzle ? "Looks like you blundered." : "Play against Manan."}
+                    {puzzle ? "Looks like you blundered." : "Play against me."}
                 </h1>
                 <p className="my-5 max-w-sm leading-6 text-zinc-400 chess-compact:hidden">
                     {puzzle
