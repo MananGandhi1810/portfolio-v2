@@ -18,7 +18,6 @@ html {
     }
 }
 
-/* Minimalist palette: clean dark mode with subtle accents */
 :root {
     --bg-900: #000000;
     --bg-800: #05050a;
@@ -31,7 +30,6 @@ html {
     --color-accent: var(--accent);
 }
 
-/* Minimalist typography and body */
 body {
     background: var(--bg-900);
     color: var(--fg-100);
@@ -48,7 +46,6 @@ body {
     }
 }
 
-/* Network background layer - very subtle */
 .network-bg {
     position: fixed;
     inset: 0;
@@ -89,7 +86,6 @@ body {
     animation: floaty 6s ease-in-out infinite;
 }
 
-/* Simple fade/slide animations used on the homepage */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -160,8 +156,6 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.04);
 }
 
-/* richer UI styles */
-/* Elevated cards - clean and minimal */
 .card-elevated {
     background: linear-gradient(
         180deg,
@@ -180,7 +174,6 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
-/* Micro-animations: subtle, fast transitions for interactive elements */
 @keyframes micro-pulse {
     0% {
         transform: scale(1);
@@ -225,19 +218,15 @@ body {
     transform: translateY(0) scale(0.995);
 }
 
-/* Focus state with accent glow for keyboard accessibility */
 .focus-accent:focus-visible {
     outline: 2px solid rgba(0, 180, 255, 0.12);
     box-shadow: 0 0 0 6px rgba(0, 180, 255, 0.04);
-    /* border-color: rgba(0, 180, 255, 0.12); */
 }
 
-/* Simple utility to apply the single accent color to text */
 .accent-text {
     color: var(--color-accent);
 }
 
-/* Subtle accent background utility */
 .accent-bg {
     background: rgba(0, 180, 255, 0.02);
     border-color: rgba(0, 180, 255, 0.06);
@@ -283,13 +272,11 @@ body {
     color: var(--accent);
 }
 
-/* header larger style */
 .site-header-compact {
     padding-top: 10px;
     padding-bottom: 10px;
 }
 
-/* accent underline animation - refined */
 .accent-underline {
     position: relative;
     display: inline-block;
@@ -312,7 +299,6 @@ body {
     transform: scaleX(1);
 }
 
-/* tag badge styles (filled) */
 .tag-badge {
     border: 1px solid rgba(255, 255, 255, 0.3);
     padding: 0.28rem 0.55rem;
@@ -320,7 +306,6 @@ body {
     color: #e6e6e6;
 }
 
-/* avatar styles */
 .avatar {
     width: 80px;
     height: 80px;
@@ -330,7 +315,6 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.04);
 }
 
-/* Programmer-y terminal block style - refined */
 .terminal {
     font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco,
         "Roboto Mono", monospace;
@@ -342,7 +326,6 @@ body {
     box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
-/* blinking caret for terminal feel */
 @keyframes caret-blink {
     0% {
         opacity: 1;
@@ -367,13 +350,11 @@ body {
     vertical-align: text-bottom;
 }
 
-/* small utility: terminal prompt label */
 .terminal .prompt {
     color: rgba(180, 180, 180, 0.7);
     margin-right: 0.5rem;
 }
 
-/* utilities */
 .focus-accent:focus-visible {
     outline: 2px solid rgba(0, 180, 255, 0.12);
     box-shadow: 0 0 0 6px rgba(0, 180, 255, 0.04);
@@ -389,7 +370,6 @@ body {
     border-color: rgba(0, 180, 255, 0.06);
 }
 
-/* masonry helper: prevent cards from breaking across CSS columns */
 .card-masonry {
     break-inside: avoid;
     -webkit-column-break-inside: avoid;
@@ -446,7 +426,6 @@ body {
     }
 }
 
-/* Keep the chessboard and controls together on small or short screens. */
 @custom-variant chess-compact {
     @media (width < 48rem), (height < 37.5rem) {
         @slot;
