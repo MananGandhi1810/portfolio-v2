@@ -445,3 +445,54 @@ body {
         animation: none;
     }
 }
+
+/* Keep the chessboard and controls together on small or short screens. */
+@custom-variant chess-compact {
+    @media (width < 48rem), (height < 37.5rem) {
+        @slot;
+    }
+}
+
+body:has(.chess-page) aside[aria-label="IntelliAnnounce announcement"] {
+    display: none;
+}
+
+@variant chess-compact {
+    div:has(> .chess-page) {
+        min-height: 100dvh;
+    }
+
+    .chess-page + footer {
+        display: none;
+    }
+
+    .chess-board {
+        max-width: calc(100dvh - 285px);
+    }
+
+    .chess-board:has(~ [aria-label="Promotion"]) {
+        max-width: calc(100dvh - 329px);
+    }
+}
+
+@media (orientation: landscape) and (height < 37.5rem) {
+    .chess-page {
+        max-width: 58rem;
+        grid-template-columns: 1fr min(46vw, 100dvh - 76px);
+        gap: 4px 16px;
+    }
+
+    .chess-page section {
+        display: contents;
+    }
+
+    .chess-page .chess-board {
+        grid-column: 2;
+        grid-row: 1 / 6;
+        max-width: none;
+    }
+
+    .chess-page h1 {
+        font-size: 20px;
+    }
+}
