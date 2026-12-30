@@ -27,7 +27,7 @@ export default function Footer() {
             </p>
             <p className="mt-2">
                 <Link href="/chess" className="accent-text focus-accent underline-offset-2 hover:underline">
-                    bored? play chess
+                    Bored? Play chess.
                 </Link>
             </p>
         </footer>
