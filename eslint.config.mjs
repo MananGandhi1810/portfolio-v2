@@ -11,6 +11,7 @@ const eslintConfig = defineConfig([
         ".next/**",
         "out/**",
         "build/**",
+        "public/stockfish/**",
         "next-env.d.ts",
     ]),
 ]);

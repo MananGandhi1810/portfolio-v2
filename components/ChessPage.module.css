@@ -1,0 +1,110 @@
+.page {
+    display: grid;
+    align-items: center;
+    gap: 3rem;
+    max-width: 64rem;
+    min-height: 78vh;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-inline: auto;
+    padding: 3.5rem 1.5rem;
+}
+
+@media (width < 768px), (height < 600px) {
+    div:has(> .page) {
+        min-height: 100dvh;
+    }
+
+    .page + footer {
+        display: none;
+    }
+
+    .page {
+        padding: 8px 16px;
+        min-height: calc(100dvh - 57px);
+        align-content: center;
+        gap: clamp(8px, 3dvh, 28px);
+        grid-template-columns: 1fr;
+        max-width: 30rem;
+    }
+
+    .page > div {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+    }
+
+    .page > div p:first-child {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .page h1 {
+        grid-column: 1 / -1;
+        font-size: clamp(18px, 6vw, 28px);
+        line-height: 1.2;
+    }
+
+    .page h1 + p {
+        display: none;
+    }
+
+    .page > div a {
+        grid-area: 1 / 2;
+        min-height: 40px;
+        padding: 0;
+        border: none;
+        font-size: 12px;
+    }
+
+    .page section > div:first-child {
+        margin-bottom: 6px;
+    }
+
+    .page .board {
+        width: min(100%, 100dvh - 285px);
+        margin-inline: auto;
+    }
+
+    .page [role="status"] {
+        margin-top: 6px;
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .page .board:where(:has(~ [role="group"])) {
+        width: min(100%, 100dvh - 329px);
+    }
+}
+
+@media (orientation: landscape) and (height < 600px) {
+    .page {
+        max-width: 58rem;
+        grid-template-columns: 1fr min(46vw, 100dvh - 76px);
+        gap: 4px 16px;
+    }
+
+    .page section {
+        display: contents;
+    }
+
+    .page section .board {
+        grid-column: 2;
+        grid-row: 1 / 6;
+        width: 100%;
+    }
+
+    .page h1 {
+        font-size: 20px;
+    }
+}
+
+@media (width < 400px), (height < 450px) {
+    .page section :is(button, a) {
+        font-size: 12px;
+        gap: 4px;
+    }
+}
+
+body:has(.page) aside[aria-label="IntelliAnnounce announcement"] {
+    display: none;
+}
