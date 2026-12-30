@@ -5,11 +5,10 @@ import { Lightbulb, RotateCcw, Shuffle } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { puzzles } from "@/data/chessPuzzles";
 import ChessPiece from "./ChessPiece";
-import styles from "./ChessPage.module.css";
 import Link from "next/link";
 
 const names = { p: "pawn", n: "knight", b: "bishop", r: "rook", q: "queen", k: "king" };
-const control = "focus-accent flex min-h-11 items-center gap-2 text-sm hover:text-[var(--accent)]";
+const control = "focus-accent flex min-h-11 items-center gap-2 text-sm chess-compact:gap-1 chess-compact:text-xs hover:text-[var(--accent)]";
 
 export function ChessGame() {
     const [round, setRound] = useState(0);
@@ -116,11 +115,11 @@ function Round({ fen, retry, next }: { fen: string; retry: () => void; next?: ()
 
     return (
         <section aria-label={next ? "Chess puzzle" : "Chess game"} className="mx-auto w-full max-w-md">
-            <div className="mb-3 flex items-center justify-between text-sm">
+            <div className="mb-3 flex items-center justify-between text-sm chess-compact:mb-1.5">
                 <h2 className="font-bold">{next && moves.length < 2 ? "Mate in one" : "Free play"}</h2>
                 <span className="text-zinc-400">{over ? "Game over" : thinking ? "Black to move" : "White to move"}</span>
             </div>
-            <div className={`${styles.board} grid aspect-square grid-cols-8 grid-rows-8 overflow-hidden`}>
+            <div className="chess-board mx-auto grid aspect-square w-full grid-cols-8 grid-rows-8 overflow-hidden">
                 {SQUARES.map((square, i) => {
                     const piece = game.get(square);
                     const dark = (i + Math.floor(i / 8)) % 2 === 1;
@@ -140,7 +139,7 @@ function Round({ fen, retry, next }: { fen: string; retry: () => void; next?: ()
                     );
                 })}
             </div>
-            <p role="status" className="mt-3 min-h-6 text-sm font-bold leading-6 accent-text sm:text-base">{status()}</p>
+            <p role="status" className="mt-3 min-h-6 font-bold leading-6 accent-text chess-compact:mt-1.5 chess-compact:text-[13px] chess-compact:leading-5">{status()}</p>
             {promotion && <div aria-label="Promotion" role="group" className="flex justify-between">
                 {(["q", "r", "b", "n"] as const).map(type =>
                     <button key={type} className={control} onClick={() => play(selected + promotion + type)}>{names[type]}</button>)}
