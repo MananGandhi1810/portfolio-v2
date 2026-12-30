@@ -10,12 +10,12 @@ export default function ChessPage({ puzzle = false }: { puzzle?: boolean }) {
                     {puzzle ? "404 / PAGE NOT FOUND" : "CHESS"}
                 </p>
                 <h1 className="text-5xl font-bold leading-tight tracking-tight chess-compact:col-span-full chess-compact:text-[clamp(18px,6vw,28px)] chess-compact:leading-[1.2]">
-                    {puzzle ? "Looks like you blundered." : "Play against me."}
+                    {puzzle ? "Looks like I blundered." : "Play against me."}
                 </h1>
                 <p className="my-5 max-w-sm leading-6 text-zinc-400 chess-compact:hidden">
                     {puzzle
-                        ? "This page doesn’t exist. Can you find checkmate in one move before you go?"
-                        : "You play White. I play Black. Take your time, there’s no clock."}
+                        ? "I couldn’t find that page. Can you checkmate me in one move?"
+                        : "I’ll play Black. You go first as White. Take your time, there’s no clock."}
                 </p>
                 <Link href="/" className="btn-primary focus-accent text-sm chess-compact:col-start-2 chess-compact:row-start-1 chess-compact:min-h-10! chess-compact:border-0! chess-compact:p-0! chess-compact:text-xs">
                     <ArrowLeft size={16} /> Back home

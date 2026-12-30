@@ -94,17 +94,17 @@ function Round({ fen, retry, next }: { fen: string; retry: () => void; next?: ()
 
     function status() {
         if (game.isCheckmate()) return game.turn() === "w"
-            ? <span className="text-rose-300">Manan wins by checkmate.</span>
-            : "Checkmate! You win.";
+            ? <span className="text-rose-300">Checkmate! I win.</span>
+            : "You checkmated me! Well played.";
         if (over) return game.isStalemate() ? "Stalemate." : "Draw.";
-        if (failed) return <span className="text-rose-300">Opponent unavailable. Please retry.</span>;
+        if (failed) return <span className="text-rose-300">I couldn’t make my move. Please try again.</span>;
         if (promotion) return "Choose a promotion piece.";
         if (thinking) return <>
             {next && moves.length === 1 && "Missed mate. "}
-            Manan is thinking…
+            I’m thinking…
         </>;
         if (last) return <>
-            <span className="text-white">Manan played </span>{last.san}
+            <span className="text-white">I played </span>{last.san}
             <span className="text-zinc-400"> · </span>
             {game.inCheck()
                 ? "You’re in check."
@@ -117,7 +117,7 @@ function Round({ fen, retry, next }: { fen: string; retry: () => void; next?: ()
         <section aria-label={next ? "Chess puzzle" : "Chess game"} className="mx-auto w-full max-w-md">
             <div className="mb-3 flex items-center justify-between text-sm chess-compact:mb-1.5">
                 <h2 className="font-bold">{next && moves.length < 2 ? "Mate in one" : "Free play"}</h2>
-                <span className="text-zinc-400">{over ? "Game over" : thinking ? "Black to move" : "White to move"}</span>
+                <span className="text-zinc-400">{over ? "Game over" : thinking ? "My turn" : "Your turn"}</span>
             </div>
             <div className="chess-board mx-auto grid aspect-square w-full grid-cols-8 grid-rows-8 overflow-hidden">
                 {SQUARES.map((square, i) => {
@@ -151,7 +151,7 @@ function Round({ fen, retry, next }: { fen: string; retry: () => void; next?: ()
                     </button> :
                     <button className={control} onClick={retry}><RotateCcw className="accent-text" size={16} /> {next ? "Retry" : "New game"}</button>}
                 {next && <>
-                    <Link href="/chess" className={control + " accent-text"}>Play chess</Link>
+                    <Link href="/chess" className={control + " accent-text"}>Play against me</Link>
                     <button className={control} onClick={next}><Shuffle className="accent-text" size={16} /> New puzzle</button>
                 </>}
             </div>
